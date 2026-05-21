@@ -29,7 +29,6 @@ A small full-stack demo project built with FastAPI and JavaScript for exploring 
 ```text
 backend/
 frontend/
-docs/
 ```
 
 ## Run Backend
@@ -50,7 +49,7 @@ xdg-open frontend/index.html
 http://127.0.0.1:8000/docs
 ```
 
-## Screenshoty
+## Screenshots
 
 ### Room Creation Dashboard
 ![Dashboard](images/dashboard.png)
