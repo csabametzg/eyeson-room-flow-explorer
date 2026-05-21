@@ -50,6 +50,11 @@ xdg-open frontend/index.html
 http://127.0.0.1:8000/docs
 ```
 
-## Screenshot
+## Screenshoty
 
-Coming soon.
+### Room Creation Dashboard
+![Dashboard](images/dashboard.png)
+
+### Eyeson Room Integration
+![Eyeson Room](images/eyeson-room.png)
+
